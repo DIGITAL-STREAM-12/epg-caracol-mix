@@ -2,128 +2,8 @@
 <tv generator-info-name="Ditu Caracol Mix EPG Scraper">
   <channel id="CaracolMix.co">
     <display-name lang="es">Caracol Mix</display-name>
-    <icon src="https://platform-static.cdn.mdstrm.com/player/logo/s-live-6aa83be0e2f41eae817c6505.png?c=20261219" />
+    <icon src="https://platform-static.cdn.mdstrm.com/player/logo/s-live-6aa83be0e2f41eae817c6505.png?c=20261220" />
   </channel>
-  <programme start="20261219050000 -0600" stop="20261219060000 -0600" channel="CaracolMix.co">
-    <title lang="es">La vuelta al mundo en 80 risas: Temporada 1 - Capitulo 05</title>
-    <desc lang="es">Laura y Jeringa recorren la Torre Eiffel y navegan por el Sena. Greeicy y Lokillo practican pole dance en Argentina, mientras Suso experimenta una limpia en el Mercado de Sonora y Melina canta karaoke en Tailandia.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261219060000 -0600" stop="20261219070000 -0600" channel="CaracolMix.co">
-    <title lang="es">La vuelta al mundo en 80 risas: Temporada 1 - Capitulo 06</title>
-    <desc lang="es">Tras ser rechazados en la Estatua de la Libertad, Suso y Jessica sobrevuelan Nueva York en helicóptero. Jeringa canta en París, Jediondo y Melina practican Muay Thai, y Lokillo junto a Greeicy disfrutan la cocina típica brasileña.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261219070000 -0600" stop="20261219080000 -0600" channel="CaracolMix.co">
-    <title lang="es">¿Dónde carajos está Umaña? - Capitulo 117</title>
-    <desc lang="es">Daniela vuelve a La Oportunidad para asistir a la boda de Lorenza. Mientras Gavilán se prepara para un campeonato de dominó, Fidel llega con serenata a su matrimonio. Antes de entrar a la iglesia, Lorenza pide hablar con él y aumenta la expectativa.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261219080000 -0600" stop="20261219090000 -0600" channel="CaracolMix.co">
-    <title lang="es">¿Dónde carajos está Umaña? - Capitulo 118</title>
-    <desc lang="es">Fidel y Lorenza inician su vida de casados y parten de luna de miel, aunque ella oculta un importante secreto. Daniela viaja a Bogotá para presentar pruebas de admisión, mientras Felipe se prepara para el campeonato de dominó y Patricio asume la alcaldía.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261219090000 -0600" stop="20261219100000 -0600" channel="CaracolMix.co">
-    <title lang="es">¿Dónde carajos está Umaña? - Capitulo 119</title>
-    <desc lang="es">La Oportunidad atrae la atención de un canal de televisión. Felipe conquista el campeonato de dominó y gana una moto, pero descubre costos inesperados para reclamarla. Mientras tanto, Sagrario sufre un accidente y Belinda sigue afectada por la traición de Payares.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261219100000 -0600" stop="20261219110000 -0600" channel="CaracolMix.co">
-    <title lang="es">¿Dónde carajos está Umaña? - Capitulo 120</title>
-    <desc lang="es">Tiburcio abandona La Oportunidad y deja su negocio encargado. Felipe obtiene el mejor resultado en el examen de validación. Belinda busca ayuda espiritual para olvidar a Payares, mientras Patricio organiza un concurso de talentos donde Cecilia sorprende con su rap.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261219110000 -0600" stop="20261219120000 -0600" channel="CaracolMix.co">
-    <title lang="es">¿Dónde carajos está Umaña? - Capitulo 121</title>
-    <desc lang="es">Belinda es hospitalizada tras aparecer herida, situación que obliga a Payares a regresar. Daniela ingresa a la universidad y admite su amor por él. Lorenza enfrenta conflictos con Fidel, mientras Felipe asume nuevas responsabilidades y Tiburcio reaparece misteriosamente.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261219120000 -0600" stop="20261219130000 -0600" channel="CaracolMix.co">
-    <title lang="es">La Ex - Capitulo 159 - Final</title>
-    <desc lang="es">Tras un mes de preparativos, Amada y Sergio celebran su boda rodeados de sus seres queridos. Mientras nacen nuevos romances, matrimonios y proyectos familiares, Paco y Margarita cumplen su sueño de ser padres y la familia Otero inicia una nueva etapa llena de felicidad.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261219130000 -0600" stop="20261219140000 -0600" channel="CaracolMix.co">
-    <title lang="es">Los canarios - Capitulo 001</title>
-    <desc lang="es">Manuel impulsa una huelga contra Evaristo justo cuando Diego llega a Bogotá. Flor revela sin querer los planes del paro, mientras un falso extranjero roba mercancía y provoca una persecución que agrava el caos en la central.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261219140000 -0600" stop="20261219150000 -0600" channel="CaracolMix.co">
-    <title lang="es">Los canarios - Capitulo 002</title>
-    <desc lang="es">Flor pierde un valioso maletín que obliga a suspender el paro. Luis ayuda a recuperarlo tras una persecución, mientras Rocky evita una tragedia y Luis termina envuelto en una serie de divertidos malentendidos amorosos.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261219150000 -0600" stop="20261219160000 -0600" channel="CaracolMix.co">
-    <title lang="es">Los canarios - Capitulo 003</title>
-    <desc lang="es">Luis difunde rumores sobre un pasajero de Rocky, provocando que Evaristo tome decisiones equivocadas. Entre despidos, aclaraciones y engaños amorosos, los malentendidos generan nuevos problemas en la empresa de taxis.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261219160000 -0600" stop="20261219170000 -0600" channel="CaracolMix.co">
-    <title lang="es">Los canarios - Capitulo 004</title>
-    <desc lang="es">La tía de Flor es detenida por su presunta participación en un robo. Al mismo tiempo, Luis asegura haber transportado a una pasajera fallecida, mientras Gustavo continúa engañando a Ana y aumenta los conflictos alrededor suyo.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261219170000 -0600" stop="20261219180000 -0600" channel="CaracolMix.co">
-    <title lang="es">La vuelta al mundo en 80 risas: Temporada 1 - Capitulo 07</title>
-    <desc lang="es">Melina y Don Jediondo exploran un mercado flotante en Tailandia, mientras Jeringa y Laura disfrutan baños turcos en España. En Estados Unidos, Jessica y Suso viven la emoción del béisbol, mientras Greeicy y Lokillo descubren la vibrante vida nocturna de Brasil.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261219180000 -0600" stop="20261219190000 -0600" channel="CaracolMix.co">
-    <title lang="es">La vuelta al mundo en 80 risas: Temporada 1 - Capitulo 08</title>
-    <desc lang="es">Suso y Jessica recorren las pirámides de Teotihuacan en México. Don Jediondo y Melina participan en un partido de bádminton en Camboya, mientras Greeicy y Lokillo liberan tensiones en Argentina. Jeringa y Laura disfrutan una noche flamenca en España.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261219190000 -0600" stop="20261219200000 -0600" channel="CaracolMix.co">
-    <title lang="es">Tu Voz Estéreo - Capitulo 0799</title>
-    <desc lang="es">Sebastián y Catalina superan una crisis de pareja causada por los celos, pero el supuesto admirador secreto de ella resulta ser Javier, un acosador obsesionado. Tras un secuestro y una intensa búsqueda, Catalina es rescatada y Javier termina en prisión.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261219200000 -0600" stop="20261219210000 -0600" channel="CaracolMix.co">
-    <title lang="es">Tu Voz Estéreo - Capitulo 0800</title>
-    <desc lang="es">Sandra, acostumbrada a ser el centro de atención, comienza a inventar enfermedades durante su embarazo. Sus decisiones terminan provocando la pérdida de su bebé y la ruptura con Diego. Arrepentida, busca el perdón de su esposo y logra recuperar su amor.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261219210000 -0600" stop="20261219220000 -0600" channel="CaracolMix.co">
-    <title lang="es">Tu Voz Estéreo - Capitulo 0802</title>
-    <desc lang="es">Freddy siente celos del talento de Camilo y provoca una agresión que agrava su delicado estado de salud. Al conocer que padece cáncer, se arrepiente profundamente. Con el tiempo, ambos superan sus diferencias y construyen una sincera amistad.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261219220000 -0600" stop="20261219230000 -0600" channel="CaracolMix.co">
-    <title lang="es">Tu Voz Estéreo - Capitulo 0803</title>
-    <desc lang="es">Rosa encuentra el billete ganador de una lotería y planea huir de su esposo abusivo. Sin embargo, al descubrir que el verdadero dueño necesita el premio para salvar a su hija, decide devolverlo. Su acto de honestidad transforma su vida para siempre.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261219230000 -0600" stop="20261220000000 -0600" channel="CaracolMix.co">
-    <title lang="es">Los canarios - Capitulo 004</title>
-    <desc lang="es">La tía de Flor es detenida por su presunta participación en un robo. Al mismo tiempo, Luis asegura haber transportado a una pasajera fallecida, mientras Gustavo continúa engañando a Ana y aumenta los conflictos alrededor suyo.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261220000000 -0600" stop="20261220010000 -0600" channel="CaracolMix.co">
-    <title lang="es">¿Dónde carajos está Umaña? - Capitulo 121</title>
-    <desc lang="es">Belinda es hospitalizada tras aparecer herida, situación que obliga a Payares a regresar. Daniela ingresa a la universidad y admite su amor por él. Lorenza enfrenta conflictos con Fidel, mientras Felipe asume nuevas responsabilidades y Tiburcio reaparece misteriosamente.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261220010000 -0600" stop="20261220020000 -0600" channel="CaracolMix.co">
-    <title lang="es">Dulce Amor - Capitulo 047</title>
-    <desc lang="es">Natalia organiza su matrimonio, pero los consejos de Teresa la hacen dudar. En paralelo, el barrio enfrenta una creciente ola de robos y sospechas sobre una inmobiliaria. Martín recibe una oportunidad laboral, mientras viejos misterios siguen creciendo.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261220020000 -0600" stop="20261220030000 -0600" channel="CaracolMix.co">
-    <title lang="es">Pecados capitales - Capitulo 030</title>
-    <desc lang="es">Tras la polémica votación, Esperanza sufre un grave deterioro físico por la falta de alimentos. Mientras Philippe y Caridad recuerdan antiguos sentimientos, Simón desaparece misteriosamente y la familia se ve obligada a aceptar la ayuda de Alberto para sobrevivir.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261220030000 -0600" stop="20261220040000 -0600" channel="CaracolMix.co">
-    <title lang="es">La Gloria de Lucho - Capitulo 10</title>
-    <desc lang="es">Lucho quiere comprar un lote, pero una herencia cambia el rumbo de Gloria. Rosalba y Everardo planean engañarla para beneficiarse, mientras Gonzalo rechaza a su padre. Milena escapa del maltrato y lucha por sobrevivir junto a su hijo.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
-  <programme start="20261220040000 -0600" stop="20261220050000 -0600" channel="CaracolMix.co">
-    <title lang="es">El Secretario - Capitulo 100</title>
-    <desc lang="es">Lorena acelera el lanzamiento de un nuevo producto mientras Félix simula pérdida de memoria para manipular a Antonia. Al mismo tiempo, Mario y Paola avanzan en una peligrosa estafa contra Industrias Copito, poniendo en riesgo el futuro de la compañía.</desc>
-    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
-  </programme>
   <programme start="20261220050000 -0600" stop="20261220060000 -0600" channel="CaracolMix.co">
     <title lang="es">La saga, negocio de familia - Capitulo 037</title>
     <desc lang="es">Tras el funeral de Pedro, Armando se niega a abandonar el país hasta vengar su muerte. Marlén descubre la relación entre Antonio y Ana María, mientras rumores sobre el control de los negocios alimentan nuevas disputas y rivalidades familiares.</desc>
@@ -252,6 +132,126 @@
   <programme start="20261221060000 -0600" stop="20261221070000 -0600" channel="CaracolMix.co">
     <title lang="es">El Secretario - Capitulo 101</title>
     <desc lang="es">El proyecto Papel Libro triunfa en Industrias Copito, mientras Félix aprovecha su supuesta amnesia para manipular a Antonia. Al mismo tiempo, Mario planea negocios turbios y Emilio sufre por el distanciamiento de la mujer que ama.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261221070000 -0600" stop="20261221080000 -0600" channel="CaracolMix.co">
+    <title lang="es">La saga, negocio de familia - Capitulo 038</title>
+    <desc lang="es">Armando y Antonio chocan por el control del negocio familiar. Mientras Armando impulsa métodos criminales para recuperar poder, Antonio es presionado para abandonar todo y marcharse a Estados Unidos con su familia, provocando una ruptura irreparable.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261221080000 -0600" stop="20261221090000 -0600" channel="CaracolMix.co">
+    <title lang="es">Los canarios - Capitulo 005</title>
+    <desc lang="es">Flor y Rocky persiguen a Gustavo mientras Luis y Evaristo aseguran haber visto un fantasma. Ana recupera su libertad y una pasajera lleva a Manuel a seguir a su esposo infiel hasta un motel con peligrosas intenciones.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261221090000 -0600" stop="20261221100000 -0600" channel="CaracolMix.co">
+    <title lang="es">¿Dónde carajos está Umaña? - Capitulo 122</title>
+    <desc lang="es">La graduación de Sagrario y Felipe reúne emociones y sorpresas. Mientras Belinda se recupera con ayuda de Payares, Fidel deslumbra en una convocatoria de talentos y Patricio busca desesperadamente un acto que conquiste a los jurados.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261221100000 -0600" stop="20261221110000 -0600" channel="CaracolMix.co">
+    <title lang="es">Dulce Amor - Capitulo 048</title>
+    <desc lang="es">Vicente regresa al barrio decidido a reconquistar a Isabel y ganarse el cariño de Flor. Al mismo tiempo, la atracción entre Natalia y Martín se hace imposible de ocultar. Un beso inesperado cambia el rumbo de sus vidas y despierta nuevas sospechas.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261221110000 -0600" stop="20261221120000 -0600" channel="CaracolMix.co">
+    <title lang="es">Pecados capitales - Capitulo 031</title>
+    <desc lang="es">Simón desaparece y la incertidumbre invade la mansión. Philippe intenta encontrar al niño sin preocupar a Esperanza, pero finalmente debe contarle la verdad. Al mismo tiempo, conflictos familiares y matrimoniales aumentan la tensión entre los residentes.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261221120000 -0600" stop="20261221130000 -0600" channel="CaracolMix.co">
+    <title lang="es">La Gloria de Lucho - Capitulo 11</title>
+    <desc lang="es">Marcela acepta viajar a EE. UU. para tratar sus cicatrices con ayuda de Nora. Gloria y Lucho se mudan a la casa heredada, pero Rosalba, Manuel y Everardo conspiran para apoderarse de la propiedad mediante engaños.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261221130000 -0600" stop="20261221140000 -0600" channel="CaracolMix.co">
+    <title lang="es">El Secretario - Capitulo 101</title>
+    <desc lang="es">El proyecto Papel Libro triunfa en Industrias Copito, mientras Félix aprovecha su supuesta amnesia para manipular a Antonia. Al mismo tiempo, Mario planea negocios turbios y Emilio sufre por el distanciamiento de la mujer que ama.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261221140000 -0600" stop="20261221150000 -0600" channel="CaracolMix.co">
+    <title lang="es">La saga, negocio de familia - Capitulo 038</title>
+    <desc lang="es">Armando y Antonio chocan por el control del negocio familiar. Mientras Armando impulsa métodos criminales para recuperar poder, Antonio es presionado para abandonar todo y marcharse a Estados Unidos con su familia, provocando una ruptura irreparable.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261221150000 -0600" stop="20261221160000 -0600" channel="CaracolMix.co">
+    <title lang="es">Los canarios - Capitulo 006</title>
+    <desc lang="es">Manuel se convierte en héroe al enfrentar a un ladrón durante un servicio, pero su vida personal se complica cuando su esposa lo descubre en un motel y lo expulsa de casa. Mientras tanto, Vidal queda vinculado a un misterioso caso relacionado con unos falsos mariachis.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261221160000 -0600" stop="20261221170000 -0600" channel="CaracolMix.co">
+    <title lang="es">¿Dónde carajos está Umaña? - Capitulo 123</title>
+    <desc lang="es">La llegada de Isabelina junto a Tiburcio despierta la preocupación de la familia Umaña. Viejas rivalidades, secretos del pasado y sospechas sobre sus verdaderas identidades amenazan con desatar un escándalo inesperado.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261221170000 -0600" stop="20261221180000 -0600" channel="CaracolMix.co">
+    <title lang="es">Dulce Amor - Capitulo 049</title>
+    <desc lang="es">Natalia confiesa a Amanda lo ocurrido con Martín sin saber que Rodrigo escucha cada palabra. Mientras tanto, Verónica y Julián admiten sus sentimientos, Juliana mantiene su rebeldía y Vicente enfrenta el rechazo de Martín por intentar regresar a su familia.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261221180000 -0600" stop="20261221190000 -0600" channel="CaracolMix.co">
+    <title lang="es">Pecados capitales - Capitulo 032</title>
+    <desc lang="es">La ausencia de Simón provoca rumores de secuestro y mantiene en alerta a toda la familia. Mientras tanto, un malentendido lleva a Gilberto a acusar injustamente a Hortensia, desatando nuevas disputas y desconfianzas dentro de la mansión.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261221190000 -0600" stop="20261221200000 -0600" channel="CaracolMix.co">
+    <title lang="es">La Gloria de Lucho - Capitulo 12</title>
+    <desc lang="es">Marcela llega a EE. UU. para sanar sus cicatrices. Rosalba finge reconciliarse con Gloria para quedarse con la casa. Lucho es agredido por Manuel, mientras Milena y su hijo reciben apoyo en la pensión de Doña Zenaida.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261221200000 -0600" stop="20261221210000 -0600" channel="CaracolMix.co">
+    <title lang="es">El Secretario - Capitulo 102</title>
+    <desc lang="es">La falsa amnesia de Félix comienza a desmoronarse cuando reacciona ante una llamada relacionada con una supuesta deuda. Mientras Antonia decide alejarse de Emilio para cuidar a su esposo, Paola aprovecha la situación para acercarse nuevamente a Félix.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261221210000 -0600" stop="20261221220000 -0600" channel="CaracolMix.co">
+    <title lang="es">La saga, negocio de familia - Capitulo 039</title>
+    <desc lang="es">Tras una serie de asesinatos ordenados por Armando, Marlén descubre la verdad y lo expulsa de su vida. Al mismo tiempo, Ana María revela el romance secreto que mantenía con Antonio, desatando un escándalo familiar de grandes proporciones.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261221220000 -0600" stop="20261221230000 -0600" channel="CaracolMix.co">
+    <title lang="es">Tu Voz Estéreo - Capitulo 0802</title>
+    <desc lang="es">Freddy siente celos del talento de Camilo y provoca una agresión que agrava su delicado estado de salud. Al conocer que padece cáncer, se arrepiente profundamente. Con el tiempo, ambos superan sus diferencias y construyen una sincera amistad.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261221230000 -0600" stop="20261222000000 -0600" channel="CaracolMix.co">
+    <title lang="es">Tu Voz Estéreo - Capitulo 0803</title>
+    <desc lang="es">Rosa encuentra el billete ganador de una lotería y planea huir de su esposo abusivo. Sin embargo, al descubrir que el verdadero dueño necesita el premio para salvar a su hija, decide devolverlo. Su acto de honestidad transforma su vida para siempre.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261222000000 -0600" stop="20261222010000 -0600" channel="CaracolMix.co">
+    <title lang="es">Tu Voz Estéreo - Capitulo 0795</title>
+    <desc lang="es">Helena desarrolla una obsesión por su jefe Arturo y no acepta su rechazo. Sus celos provocan conflictos personales y laborales hasta que empuja a Violeta por unas escaleras. Descubierta por las autoridades, termina detenida.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261222010000 -0600" stop="20261222020000 -0600" channel="CaracolMix.co">
+    <title lang="es">Los canarios - Capitulo 006</title>
+    <desc lang="es">Manuel se convierte en héroe al enfrentar a un ladrón durante un servicio, pero su vida personal se complica cuando su esposa lo descubre en un motel y lo expulsa de casa. Mientras tanto, Vidal queda vinculado a un misterioso caso relacionado con unos falsos mariachis.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261222020000 -0600" stop="20261222030000 -0600" channel="CaracolMix.co">
+    <title lang="es">¿Dónde carajos está Umaña? - Capitulo 123</title>
+    <desc lang="es">La llegada de Isabelina junto a Tiburcio despierta la preocupación de la familia Umaña. Viejas rivalidades, secretos del pasado y sospechas sobre sus verdaderas identidades amenazan con desatar un escándalo inesperado.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261222030000 -0600" stop="20261222040000 -0600" channel="CaracolMix.co">
+    <title lang="es">Dulce Amor - Capitulo 049</title>
+    <desc lang="es">Natalia confiesa a Amanda lo ocurrido con Martín sin saber que Rodrigo escucha cada palabra. Mientras tanto, Verónica y Julián admiten sus sentimientos, Juliana mantiene su rebeldía y Vicente enfrenta el rechazo de Martín por intentar regresar a su familia.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261222040000 -0600" stop="20261222050000 -0600" channel="CaracolMix.co">
+    <title lang="es">Pecados capitales - Capitulo 032</title>
+    <desc lang="es">La ausencia de Simón provoca rumores de secuestro y mantiene en alerta a toda la familia. Mientras tanto, un malentendido lleva a Gilberto a acusar injustamente a Hortensia, desatando nuevas disputas y desconfianzas dentro de la mansión.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261222050000 -0600" stop="20261222060000 -0600" channel="CaracolMix.co">
+    <title lang="es">La Gloria de Lucho - Capitulo 12</title>
+    <desc lang="es">Marcela llega a EE. UU. para sanar sus cicatrices. Rosalba finge reconciliarse con Gloria para quedarse con la casa. Lucho es agredido por Manuel, mientras Milena y su hijo reciben apoyo en la pensión de Doña Zenaida.</desc>
+    <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
+  </programme>
+  <programme start="20261222060000 -0600" stop="20261222070000 -0600" channel="CaracolMix.co">
+    <title lang="es">El Secretario - Capitulo 102</title>
+    <desc lang="es">La falsa amnesia de Félix comienza a desmoronarse cuando reacciona ante una llamada relacionada con una supuesta deuda. Mientras Antonia decide alejarse de Emilio para cuidar a su esposo, Paola aprovecha la situación para acercarse nuevamente a Félix.</desc>
     <icon src="https://crop-platform-static.cdn.mdstrm.com/custom_files/688aae6d61c87d6274c05065/live-stream/6aa83be0e2f41eae817c6505/image-landscape/tapa-de-canal-cm-web-1789485036600.jpg" />
   </programme>
 </tv>
